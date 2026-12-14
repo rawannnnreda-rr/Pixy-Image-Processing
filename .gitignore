@@ -1,0 +1,53 @@
+# ---------------------------------------------------------
+# Pixy - root .gitignore
+# Keeps generated files, installed packages and secrets
+# out of Git. (frontend/ also has its own .gitignore.)
+# ---------------------------------------------------------
+
+# --- Python virtual environments (recreate with: pip install -r requirements.txt)
+venv/
+.venv/
+env/
+
+# --- Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node / frontend
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+npm-debug.log*
+
+# --- Secrets and local configuration (never commit these)
+.env
+.env.*
+!.env.example
+
+# --- Uploaded / generated images created while testing
+backend/uploads/
+backend/tmp/
+
+# --- Editor and operating-system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.log
+
+# --- Project backups (do not upload)
+backend_backup/
+*.zip
+
+# --- Local code backups
+*.bak
+frontend/src/App_Before_Section7.tsx

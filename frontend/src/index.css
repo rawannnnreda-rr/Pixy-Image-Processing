@@ -1,0 +1,135 @@
+/*
+  Pixy - design tokens and base styles
+  ------------------------------------
+  The palette is the original Pixy palette: dusty pink, soft blush, burgundy and white.
+  All colours live here as variables, so App.css never repeats a hex code.
+  (Phase 0 note: the old Vite-template rules that squeezed the app into a centred 1126px
+  column were replaced; the editor needs the full window width.)
+*/
+
+:root {
+  --bg: #faf7f8;
+  --surface: #ffffff;
+  --blush: #f7eaf0;
+  --blush-soft: #fdf8fa;
+  --dusty: #d9b6c5;
+  --rose: #a64d70;
+  --rose-dark: #8e3f5f;
+  --burgundy: #71364e;
+  --burgundy-deep: #4d2939;
+  --ink: #38242d;
+  --muted: #796671;
+  --muted-soft: #998792;
+  --line: #eee5e9;
+  --line-strong: #e2d3da;
+
+  --danger: #a8323e;
+  --danger-bg: #fdecee;
+  --warning: #8a5a14;
+  --warning-bg: #fff6e5;
+  --success: #3d7a5a;
+
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 22px;
+  --shadow-sm: 0 1px 2px rgba(77, 41, 57, 0.06);
+  --shadow: 0 8px 28px rgba(77, 41, 57, 0.08);
+  --focus: 0 0 0 3px rgba(166, 77, 112, 0.35);
+
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg);
+  color-scheme: light; /* Pixy has no dark theme */
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--burgundy-deep);
+}
+
+img,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+code {
+  font-family: Consolas, 'Cascadia Mono', monospace;
+  font-size: 0.9em;
+  background: rgba(113, 54, 78, 0.08);
+  padding: 1px 6px;
+  border-radius: 6px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
